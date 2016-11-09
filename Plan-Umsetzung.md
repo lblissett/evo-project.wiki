@@ -12,7 +12,7 @@
 #### Population
  
 * fixe Alleldefinition
-* x Anfangsindividuen
+* X Anfangsindividuen
 
 #### Elternselektion
 
