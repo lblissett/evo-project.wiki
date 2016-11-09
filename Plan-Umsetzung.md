@@ -30,7 +30,7 @@
  * aus Eltern + Kindern soll neue Population gewählt werden
 * zuerst die besten A Individuen nehmen
  * A wächst linear von Generation zu Generation um +1 an (Gesamtpopulation soll wachsen) 
-* dann aus Rest zufällig B Individuen auswählen (B = const)
+* dann aus Rest zufällig B Individuen auswählen
 
 #### Mutation
 
