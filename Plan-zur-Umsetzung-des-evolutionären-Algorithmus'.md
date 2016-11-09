@@ -1,28 +1,28 @@
-#### Zu untersuchender Faktor: 
+## Zu untersuchender Faktor: 
 
 * **Kodierung** -> Reelle vs. Binärkodierung
 
-#### Testfunktion:
+## Testfunktion:
 
 * Minimierung der Griewank–Funktion
 
 
-#### Population
+## Population
  
 * fixe Alleldefinition
 * X Anfangsindividuen
 
-#### Elternselektion
+## Elternselektion
 
 * Anzahl Elternpaare = E
 * zufällige Auswahl
 
-#### Rekombination
+## Rekombination
 
 * für Reelle Kodierung: *intermediäre Rekombination*
 * für Binärkodierung: *Zwei-Punkt-Rekombination*
 
-#### Umweltselektion
+## Umweltselektion
 
 * *(μ + λ)–Selektion* (Plus–Selektion) 
  * aus Eltern + Kindern soll neue Population gewählt werden
@@ -30,7 +30,7 @@
  * A wächst linear von Generation zu Generation um +1 an (Gesamtpopulation soll wachsen) 
 * dann aus Rest zufällig B Individuen auswählen
 
-#### Mutation
+## Mutation
 
 * Mutationswahrscheinlichkeit M [0,1]
 * von jedem Individuum soll zufällig ein Gen ausgewählt werden
@@ -41,7 +41,7 @@
   * zufällig von dem gewählten Binär-Allel ein Bit auswählen
   * wenn z < M, dann switche Bit von 0 zu 1 bzw. 1 zu 0
 
-#### Abbruchkriterium
+## Abbruchkriterium
 
 * Wenn Fitnesswert f(x) < 0.01
 * nach 2000 Generationen Abbruch
