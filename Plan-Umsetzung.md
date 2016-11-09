@@ -38,7 +38,3 @@
 * Binärkodierung:
   * zufällig von dem gewählten Binär-Allel ein Bit auswählen
   * wenn z < m, dann switche Bit von 0 zu 1 bzw. 1 zu 0
-  
- 
-
- * 
