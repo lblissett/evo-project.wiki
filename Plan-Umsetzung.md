@@ -1,8 +1,12 @@
 ###Plan zur Umsetzung des evolutionären Algorithmus'
 
-####Zu untersuchender Faktor: 
+#### Zu untersuchender Faktor: 
 
 * **Kodierung** -> Reelle vs. Binärkodierung
+
+#### Testfunktion:
+
+* Minimierung der Griewank–Funktion
 
 
 #### Population
@@ -38,3 +42,8 @@
 * Binärkodierung:
   * zufällig von dem gewählten Binär-Allel ein Bit auswählen
   * wenn z < m, dann switche Bit von 0 zu 1 bzw. 1 zu 0
+
+#### Abbruchkriterium
+
+* Wenn Fitnesswert f(x) < 0.1 UND
+* nach 2000 Generationen Abbruch
