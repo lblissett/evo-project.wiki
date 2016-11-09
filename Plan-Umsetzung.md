@@ -21,12 +21,12 @@
 
 #### Rekombination
 
-* für Reelle Kodierung: intermediäre Rekombination
-* für Binärkodierung: Zwei-Punkt-Rekombination
+* für Reelle Kodierung: *intermediäre Rekombination*
+* für Binärkodierung: *Zwei-Punkt-Rekombination*
 
 #### Umweltselektion
 
-* (μ + λ)–Selektion (Plus–Selektion) 
+* *(μ + λ)–Selektion* (Plus–Selektion) 
  * aus Eltern + Kindern soll neue Population gewählt werden
 * zuerst die besten A Individuen nehmen
  * A wächst linear von Generation zu Generation um +1 an (Gesamtpopulation soll wachsen) 
