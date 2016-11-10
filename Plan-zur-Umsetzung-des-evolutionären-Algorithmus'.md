@@ -15,7 +15,7 @@
 ## Elternselektion
 
 * Anzahl Elternpaare = E
-* zufällige Auswahl
+* **zufällige Selektion**
 
 ## Rekombination
 
