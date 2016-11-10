@@ -5,11 +5,12 @@
 ## Testfunktion
 
 * Minimierung der Griewank–Funktion
+* für 3 verschiedene n (n = 5, 20, 50)
 
 
 ## Population
  
-* fixe Alleldefinition
+* fixe Ausgangspopulation
 * X Anfangsindividuen
 
 ## Elternselektion
@@ -20,7 +21,7 @@
 ## Rekombination
 
 * für **Reelle Kodierung**: *intermediäre Rekombination*
-* für **Binärkodierung**: *Zwei-Punkt-Rekombination*
+* für **Binärkodierung**: *Ein-Punkt- und Zwei-Punkt-Rekombination*
 
 ## Mutation
 
