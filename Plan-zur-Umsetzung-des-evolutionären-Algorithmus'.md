@@ -21,7 +21,7 @@
 ## Rekombination
 
 * für **Reelle Kodierung**: *intermediäre Rekombination*
-* für **Binärkodierung**: *Ein-Punkt- und Zwei-Punkt-Rekombination*
+* für **Binärkodierung**: *Ein-Punkt- und Zwei-Punkt-Rekombination* (Zwei-Punkt: Mittelteil austauschen)
 
 ## Mutation
 
