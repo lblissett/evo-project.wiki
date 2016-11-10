@@ -1,8 +1,8 @@
-## Zu untersuchender Faktor: 
+## Zu untersuchender Faktor
 
 * **Kodierung** -> Reelle vs. Binärkodierung
 
-## Testfunktion:
+## Testfunktion
 
 * Minimierung der Griewank–Funktion
 
