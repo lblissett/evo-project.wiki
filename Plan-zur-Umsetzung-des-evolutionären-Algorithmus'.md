@@ -19,17 +19,17 @@
 
 ## Rekombination
 
-* für Reelle Kodierung: *intermediäre Rekombination*
-* für Binärkodierung: *Zwei-Punkt-Rekombination*
+* für **Reelle Kodierung**: *intermediäre Rekombination*
+* für **Binärkodierung**: *Zwei-Punkt-Rekombination*
 
 ## Mutation
 
 * Mutationswahrscheinlichkeit M [0,1]
 * von jedem Individuum soll zufällig ein Gen ausgewählt werden
 * Für Mutation eines Gens Zufallszahl z [0,1] ermitteln
-* Reelle Kodierung: 
+* **Reelle Kodierung**: 
   * wenn z < M, dann mutiere: addiere zum gewählten Allel einen festen Wert w
-* Binärkodierung:
+* **Binärkodierung**:
   * zufällig von dem gewählten Binär-Allel ein Bit auswählen
   * wenn z < M, dann switche Bit von 0 zu 1 bzw. 1 zu 0
 
@@ -37,9 +37,9 @@
 
 * *(μ + λ)–Selektion* (**Plus–Selektion**) 
  * aus Eltern + Kindern soll neue Population gewählt werden
-* zuerst die besten A Individuen nehmen (**deterministische Selektion**)
- * A wächst linear von Generation zu Generation um +1 an (Gesamtpopulation soll wachsen) 
-* dann aus Rest zufällig B Individuen auswählen
+* zuerst die besten **A Individuen** nehmen (**deterministische Selektion**)
+ * A wächst linear von Generation zu Generation um +1 an (**Gesamtpopulation soll wachsen**) 
+* dann aus Rest **zufällig B Individuen** auswählen
 
 ## Abbruchkriterium
 
