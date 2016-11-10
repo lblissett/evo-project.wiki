@@ -22,14 +22,6 @@
 * für Reelle Kodierung: *intermediäre Rekombination*
 * für Binärkodierung: *Zwei-Punkt-Rekombination*
 
-## Umweltselektion
-
-* *(μ + λ)–Selektion* (Plus–Selektion) 
- * aus Eltern + Kindern soll neue Population gewählt werden
-* zuerst die besten A Individuen nehmen
- * A wächst linear von Generation zu Generation um +1 an (Gesamtpopulation soll wachsen) 
-* dann aus Rest zufällig B Individuen auswählen
-
 ## Mutation
 
 * Mutationswahrscheinlichkeit M [0,1]
@@ -40,6 +32,14 @@
 * Binärkodierung:
   * zufällig von dem gewählten Binär-Allel ein Bit auswählen
   * wenn z < M, dann switche Bit von 0 zu 1 bzw. 1 zu 0
+
+## Umweltselektion
+
+* *(μ + λ)–Selektion* (Plus–Selektion) 
+ * aus Eltern + Kindern soll neue Population gewählt werden
+* zuerst die besten A Individuen nehmen
+ * A wächst linear von Generation zu Generation um +1 an (Gesamtpopulation soll wachsen) 
+* dann aus Rest zufällig B Individuen auswählen
 
 ## Abbruchkriterium
 
