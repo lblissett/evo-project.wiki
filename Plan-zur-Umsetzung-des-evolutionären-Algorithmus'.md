@@ -43,5 +43,5 @@
 
 ## Abbruchkriterium
 
-* Wenn Fitnesswert f(x) < 0.01
+* Wenn Fitnesswert **f(x) < 0.01**
 * nach 2000 Generationen Abbruch
