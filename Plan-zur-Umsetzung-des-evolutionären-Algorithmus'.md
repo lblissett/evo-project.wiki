@@ -38,7 +38,7 @@
 * *(μ + λ)–Selektion* (**Plus–Selektion**) 
  * aus Eltern + Kindern soll neue Population gewählt werden
 * zuerst die besten **A Individuen** nehmen (**deterministische Selektion**)
- * A wächst linear von Generation zu Generation um +1 an (**Gesamtpopulation soll wachsen**) 
+ * **Gesamtpopulation soll wachsen**  (A wächst linear von Generation zu Generation um +1 an)
 * dann aus Rest **zufällig B Individuen** auswählen
 
 ## Abbruchkriterium
