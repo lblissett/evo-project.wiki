@@ -14,7 +14,7 @@ Welcome to the evo-project wiki!
  * Einfluss Mutationsrate
  * Alle konkreten Parameterwerte
 1. Ergebnisse
- * Mittlerer Fitnesswert-Zyklus-Verlauf für Reelle Kodierung, Binärkodierung 1-Punkt und 2-Punkt
+ * (Mittlerer) Fitnesswert-Zyklus-Verlauf für Reelle Kodierung, Binärkodierung 1-Punkt und 2-Punkt
   * für n = 5, 20, 50
  * Mittlerer bester Fitnesswert für Reelle Kodierung, Binärkodierung (1-Punkt + 2-Punkt)
   * für n = 5, 20, 50
