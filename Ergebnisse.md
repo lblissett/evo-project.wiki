@@ -1,6 +1,8 @@
 ### Plan, welche Ergebnisse dargestellt werden sollen:
 
-1. Fitnesswert-Zyklusschritt-Verlauf
+Mittelwert aus jeweils 1000 Algorithmus-Durchläufen bilden
+
+1. Mittleren Fitnesswert-Zyklusschritt-Verlauf
  * Reelle Kodierung
  * Binärcodierung mit 1-Punkt-Rekombination
  * Binärcodierung mit 2-Punkt-Rekombination
