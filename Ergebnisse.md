@@ -13,6 +13,7 @@ Mittelwert aus jeweils 100 Algorithmus-Durchläufen bilden
 # Empirie
 ##Fall 1 (sehr gute Ergebnisse = 0,0)
 
+* Binäre.Twopoint
 * Zyklen: 500
 * Startpopulation: 10
 * Gene: 5
@@ -20,6 +21,8 @@ Mittelwert aus jeweils 100 Algorithmus-Durchläufen bilden
 * Mutationswahrscheinlichkeit: 0.001
 
 ## Fall 2 (schlechte Ergebnisse > 1)
+
+* Binäre.Twopoint
 * Zyklen: 500
 * Startpopulation: 10
 * Gene: >10
