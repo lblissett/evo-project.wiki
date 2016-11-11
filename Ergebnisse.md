@@ -1,0 +1,1 @@
+Plan, welche Ergebnisse dargestellt werden sollen
