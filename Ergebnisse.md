@@ -8,6 +8,4 @@ Mittelwert aus jeweils 100 Algorithmus-Durchläufen bilden
  * Binärcodierung mit 2-Punkt-Rekombination
  * für n = 5, 20, 50
 2. Mittleren Fitnesswert Reelle vs. Binärcodierung
- * für n = 5
- * für n = 20
- * für n = 50
+ * für n = 5, 20, 50
