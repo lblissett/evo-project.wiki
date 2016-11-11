@@ -2,7 +2,7 @@
 
 Mittelwert aus jeweils 100 Algorithmus-Durchläufen bilden
 
-1. Mittleren Fitnesswert-Zyklusschritt-Verlauf
+1. Mittleren Fitnesswert-Zyklusschritt-Verlauf (für 2000 Zyklen)
  * Reelle Kodierung
  * Binärcodierung mit 1-Punkt-Rekombination
  * Binärcodierung mit 2-Punkt-Rekombination
