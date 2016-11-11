@@ -14,7 +14,7 @@ Empirie
 Fall 1 (sehr gutes Ergebnis)
 Zyklen: 500
 Startpopulation: 10
-Gene: 20
+Gene: 5
 Rekombinationswahrscheinlichkeit: 0.7
 Mutationswahrscheinlichkeit: 0.001
 
