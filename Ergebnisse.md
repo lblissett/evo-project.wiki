@@ -1,1 +1,10 @@
-Plan, welche Ergebnisse dargestellt werden sollen
+### Plan, welche Ergebnisse dargestellt werden sollen:
+
+1. Fitnesswert-Zyklusschritt-Verlauf
+ * Reelle Kodierung
+ * Binärcodierung mit 1-Punkt-Rekombination
+ * Binärcodierung mit 2-Punkt-Rekombination
+2. Mittleren Fitnesswert Reelle vs. Binärcodierung
+ * für n = 5
+ * für n = 20
+ * für n = 50
