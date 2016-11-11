@@ -1,6 +1,6 @@
 ### Plan, welche Ergebnisse dargestellt werden sollen:
 
-Mittelwert aus jeweils 1000 Algorithmus-Durchläufen bilden
+Mittelwert aus jeweils 100 Algorithmus-Durchläufen bilden
 
 1. Mittleren Fitnesswert-Zyklusschritt-Verlauf
  * Reelle Kodierung
