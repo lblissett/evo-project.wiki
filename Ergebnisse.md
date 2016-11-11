@@ -9,3 +9,13 @@ Mittelwert aus jeweils 100 Algorithmus-Durchläufen bilden
  * für n = 5, 20, 50
 2. Mittleren Fitnesswert Reelle vs. Binärcodierung
  * für n = 5, 20, 50
+
+Empirie
+Fall 1 (sehr gutes Ergebnis)
+Zyklen: 500
+Startpopulation: 10
+Gene: 20
+Rekombinationswahrscheinlichkeit: 0.7
+Mutationswahrscheinlichkeit: 0.001
+
+
