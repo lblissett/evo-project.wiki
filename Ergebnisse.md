@@ -29,4 +29,10 @@ Mittelwert aus jeweils 100 Algorithmus-Durchläufen bilden
 * Rekombinationswahrscheinlichkeit: 0.7
 * Mutationswahrscheinlichkeit: 0.001
 
+## Wachsende Bevölkerung
+
+### 50 Gene
+
+
+
 
