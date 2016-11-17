@@ -31,7 +31,19 @@ Mittelwert aus jeweils 100 Algorithmus-Durchläufen bilden
 
 ## Wachsende Bevölkerung
 
-### 50 Gene
+![](https://github.com/lblissett/evo-project/blob/master/src/presentation/results/growing/1500/5-gene.svg)
+
+![](https://github.com/lblissett/evo-project/blob/master/src/presentation/results/growing/1500/20-gene.svg)
+
+![](https://github.com/lblissett/evo-project/blob/master/src/presentation/results/growing/1500/50-gene.svg)
+
+## Stabile Bevölkerung
+
+![](https://github.com/lblissett/evo-project/blob/master/src/presentation/results/stable/1500/stable-5-gene.svg)
+
+![](https://github.com/lblissett/evo-project/blob/master/src/presentation/results/stable/1500/stable-20-gene.svg)
+
+![](https://github.com/lblissett/evo-project/blob/master/src/presentation/results/stable/1500/stable-50-gene.svg)
 
 
 
